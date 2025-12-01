@@ -1,0 +1,25 @@
+# Ignore core WordPress folders
+wp-admin/
+wp-includes/
+
+# Ignore dynamic WP content
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/languages/
+
+# Ignore all plugins except custom ones
+wp-content/plugins/*
+
+# Keep your custom plugins (remove "*" if you have any custom folder)
+!wp-content/plugins/my-custom-plugin/
+
+# Sensitive files
+wp-config.php
+
+# Others
+node_modules/
+vendor/
+*.log
+.env
